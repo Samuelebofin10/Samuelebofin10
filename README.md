@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Samuel 👋
 
-<!--
-**Samuelebofin10/Samuelebofin10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS Student at Louisiana Tech, concentrating in Cloud/Big Data and AI/ML.
 
-Here are some ideas to get you started:
+## What I've built
+- **[AI Buddy](https://github.com/Samuelebofin10/AI-Buddy)**: voice-controlled robot using Python, Bluetooth and the Claude API. 1st Best Overall at the Louisiana Tech campus expo.
+  
+- **CRM data pipeline**: pulled 14,000+ emails through Microsoft Graph into 1,270 unique contacts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Right now
+Learning C, cleaning up my projects, and looking for a Summer 2027 software internship.
+
+📫 ebofinsamuel@gmail.com · [LinkedIn](https://linkedin.com/in/samuel-ebofin)
